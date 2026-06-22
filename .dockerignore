@@ -1,0 +1,12 @@
+.gradle
+build
+.idea
+.vscode
+bin
+*.iml
+.git
+.gitignore
+postman
+docker-compose.yml
+Dockerfile
+.dockerignore
